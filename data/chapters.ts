@@ -1,0 +1,68 @@
+import { Chapter } from "@/types/physiology";
+
+// 章节数据保持纯对象结构，便于未来迁移到 CMS 或数据库。
+export const chapters: Chapter[] = [
+  {
+    id: "intro",
+    number: "01",
+    title: "绪论",
+    shortDescription: "建立稳态、反馈与生理调节的全局认知框架。",
+    themeColor: "cyan",
+    plannedModuleCount: 3,
+    learningAdvice: "先抓住“稳态-反馈-调节”主线，再进入各系统细节。",
+  },
+  {
+    id: "cell-basics",
+    number: "02",
+    title: "细胞的基本功能",
+    shortDescription: "理解跨膜转运、电位形成与兴奋性的细胞基础机制。",
+    themeColor: "sky",
+    plannedModuleCount: 3,
+    learningAdvice: "重点观察离子浓度变化与膜电位变化之间的因果关系。",
+  },
+  {
+    id: "blood",
+    number: "03",
+    title: "血液",
+    shortDescription: "掌握血液组成、止血凝血与临床相关指标变化。",
+    themeColor: "teal",
+    plannedModuleCount: 3,
+    learningAdvice: "把血液成分功能与止血过程按时间顺序串联理解。",
+  },
+  {
+    id: "circulation",
+    number: "04",
+    title: "血液循环",
+    shortDescription: "从泵功能、压力流量关系到整体循环调节。",
+    themeColor: "blue",
+    plannedModuleCount: 3,
+    learningAdvice: "先打通心脏泵血与外周阻力，再看不同调节环节。",
+  },
+  {
+    id: "respiration",
+    number: "05",
+    title: "呼吸",
+    shortDescription: "理解肺通气、气体交换与氧运输曲线的动态变化。",
+    themeColor: "indigo",
+    plannedModuleCount: 3,
+    learningAdvice: "把通气、弥散、血红蛋白结合三层过程分层学习。",
+  },
+  {
+    id: "digestion",
+    number: "06",
+    title: "消化和吸收",
+    shortDescription: "建立消化道运动、分泌与营养吸收协同机制。",
+    themeColor: "emerald",
+    plannedModuleCount: 3,
+    learningAdvice: "按“运动-分泌-吸收”顺序看每段消化道的分工。",
+  },
+  {
+    id: "renal",
+    number: "07",
+    title: "肾的排泄功能",
+    shortDescription: "掌握滤过、重吸收、分泌与酸碱平衡调节。",
+    themeColor: "slate",
+    plannedModuleCount: 3,
+    learningAdvice: "用物质去向追踪法理解肾单位各段的处理逻辑。",
+  },
+];
