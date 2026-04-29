@@ -1,4 +1,4 @@
-import { LearningModule } from "@/types/physiology";
+﻿import { LearningModule } from "@/types/physiology";
 
 export const learningModules: LearningModule[] = [
   {
@@ -112,9 +112,9 @@ export const learningModules: LearningModule[] = [
     learningGoals: ["判断凝血异常可能环节", "强化流程顺序与条件判断"],
   },
   {
-    id: "circulation-cardiac-cycle",
+    id: "cardiac-cycle",
     chapterId: "circulation",
-    title: "心动周期动态演示",
+    title: "心动周期交互演示",
     summary: "同步观察心腔压力、容积与瓣膜状态变化。",
     type: "interactive",
     difficulty: "intermediate",
@@ -244,3 +244,4 @@ export const learningModules: LearningModule[] = [
     learningGoals: ["完成酸碱失衡初步判读", "理解肾脏代偿在稳态中的作用"],
   },
 ];
+

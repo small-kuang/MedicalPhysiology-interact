@@ -24,16 +24,21 @@ export default function HomePage() {
             这里不是电子课本，而是帮助你“看懂变化、串起机制、完成自检”的交互式学习空间。
           </p>
           <div className="flex flex-wrap items-center gap-3">
-            <Button href="/chapters">进入章节总览</Button>
+            <Button
+              href="/chapters"
+              variant="secondary"
+              className="!border-cyan-300 !bg-cyan-50 !text-cyan-900 hover:!bg-cyan-100 focus-visible:!outline-cyan-500"
+            >
+              进入章节总览
+            </Button>
             <Button href="/chapters/intro" variant="secondary">
               从绪论开始
             </Button>
           </div>
         </div>
+
         <aside className="rounded-2xl border border-slate-200 bg-slate-50/80 p-6">
-          <h2 className="text-sm font-semibold tracking-wide text-slate-800">
-            平台定位
-          </h2>
+          <h2 className="text-sm font-semibold tracking-wide text-slate-800">平台定位</h2>
           <p className="mt-3 text-sm leading-6 text-slate-600">
             采用“交互动画 + 知识点总结 + 小测试”的统一模块结构，支持章节持续扩展，并保持教学逻辑一致。
           </p>

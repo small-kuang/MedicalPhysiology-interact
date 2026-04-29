@@ -10,9 +10,7 @@ export function SiteHeader() {
             MP
           </span>
           <div>
-            <p className="text-sm font-semibold text-slate-900">
-              医学生理学交互学习平台
-            </p>
+            <p className="text-sm font-semibold text-slate-900">医学生理学交互学习平台</p>
             <p className="text-xs text-slate-500">Interactive Physiology Lab</p>
           </div>
         </Link>
@@ -20,7 +18,12 @@ export function SiteHeader() {
           <Button href="/" variant="secondary" size="sm">
             首页
           </Button>
-          <Button href="/chapters" size="sm">
+          <Button
+            href="/chapters"
+            size="sm"
+            variant="secondary"
+            className="!border-cyan-300 !bg-cyan-50 !text-cyan-900 hover:!bg-cyan-100 focus-visible:!outline-cyan-500"
+          >
             章节
           </Button>
         </nav>
